@@ -1,0 +1,5 @@
+{
+  "name": "AssetForge AI",
+  "description": "A fully offline, smart developer tool for analyzing, cropping, and generating game assets from images using TensorFlow.js and Computer Vision.",
+  "requestFramePermissions": []
+}
